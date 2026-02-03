@@ -918,7 +918,7 @@ MODEL_NAME = "gpt-3.5-turbo"    # Modelo más económico
 
 ## 👨‍💻 Autor
 
-**Andrea** - Desarrollador de IA y Agentes Inteligentes
+**Evaristo Sandoval Gil** - Desarrollador de IA y Agentes Inteligentes
 
 ### Sobre este Proyecto
 
